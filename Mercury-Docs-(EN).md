@@ -1,4 +1,4 @@
-# Mercury Docs
+# Contents
 
 Welcome to the Mercury documentation!
 
